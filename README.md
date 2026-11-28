@@ -3,26 +3,10 @@
 Backend & AI Engineer building scalable distributed systems, event-driven pipelines, and production-grade LLM infrastructure.
 
 ---
-
 ## About
-
 I specialize in designing and operating distributed backend systems that handle real-world production workloads reliably and efficiently.
+Currently working as an AI Engineer at **HCLTech**
 
-Currently working as an AI Engineer at **Insurance Samadhan**, where I:
-
-- Architect Kafka-based event-driven microservices
-- Build production LLM + RAG pipelines
-- Optimize backend systems for throughput and latency
-- Design fault-tolerant async processing workflows
-- Implement observability and centralized logging infrastructure
-
-Key Impact:
-- Increased system throughput **3×**
-- Reduced backend latency by **56%**
-- Lowered infrastructure costs by **92%**
-- Improved document extraction accuracy by **40%**
-
----
 
 ## Core Expertise
 
@@ -64,18 +48,6 @@ A cryptographically verifiable, time-sortable distributed identifier system desi
 
 Repository:
 https://github.com/KishanKumar08/veridjs
-
----
-
-## Engineering Approach
-
-- Design for failure from day one
-- Optimize for performance and cost
-- Build systems that scale predictably
-- Keep architecture clean and observable
-- Ship AI systems that work in production, not demos
-
----
 
 ## Connect
 
